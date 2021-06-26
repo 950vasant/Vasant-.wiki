@@ -15,8 +15,8 @@ The Biosynthseis of aromatic substances occurs in the leaves, which are where th
 
 ### Tools
 
-## Gtepapers
-- Getpapers is a tool written by Rik Smith-Unna, used for downloading research papers by using single line command. It can be used for searching metadata, fulltexts (in a PDF or XML form), and supplementary materials through majorly from EuropePMC along with ArXiv and Crossref. Getpapers is a convenient tool for obtaining huge numbers of papers quickly for reading or bibliometric research. 
+## gtepapers
+- getpapers is a tool written by Rik Smith-Unna, used for downloading research papers by using single line command. It can be used for searching metadata, fulltexts (in a PDF or XML form), and supplementary materials through majorly from EuropePMC along with ArXiv and Crossref. Getpapers is a convenient tool for obtaining huge numbers of papers quickly for reading or bibliometric research. 
 -The following link gives a step-by-step tutorial for installing getpapers on your local system: 
  https://github.com/petermr/tigr2ess/blob/master/installation/windows/INSTALLATION.md
 - Open a command line and enter getpapers, to validate the installation. 
