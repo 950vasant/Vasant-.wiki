@@ -107,3 +107,7 @@ optional arguments:
 - Wikidata is an open and free repository of information that can be edited by both humans and machines. Wikidata includes a number of characteristics that are essential for a scientific knowledgebase, including the way to obtain references and qualifiers for individual claims, a simple live updating method, and the ability to audit every modification via public registers. Wikidata collaborates with a number of other organisations in a range of fields. Wikidata's design is built on widely used web standards for expressing its content, such as XML, JSON, and RDF.
 
 ![New Microsoft PowerPoint Presentation](https://user-images.githubusercontent.com/78352043/123509460-4f114300-d693-11eb-9542-67d4d965c900.jpg)
+
+# Methodology
+## Dictionary formation
+-
