@@ -108,6 +108,12 @@ optional arguments:
 
 ![New Microsoft PowerPoint Presentation](https://user-images.githubusercontent.com/78352043/123509460-4f114300-d693-11eb-9542-67d4d965c900.jpg)
 
+## Git clone
+- To run software, you must clone the following repositories into your local machine using the command line prompt (cmd)
+dictionary: git clone https://github.com/petermr/dictionary
+- CEVOpen: git clone https://github.com/petermr/CEVOpen
+- openDiagram: git clone https://github.com/petermr/openDiagram
+
 # Methodology
 ## Dictionary formation
 -
