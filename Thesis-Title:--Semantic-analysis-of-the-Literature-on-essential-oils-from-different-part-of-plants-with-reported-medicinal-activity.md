@@ -116,4 +116,7 @@ dictionary: git clone https://github.com/petermr/dictionary
 
 # Methodology
 ## Creation of dictionary `plant_part`
-- 
+- Collected wikidata IDs from the previous dictionary created by Emanuel Faria containing 285 entries. 
+- Previous dictionary link : https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlantPart/eoPlantPart.xml
+- I created a SPARQL query using the wikidata IDs that I collected from previous dictionary.
+-
