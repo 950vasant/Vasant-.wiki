@@ -126,7 +126,8 @@ dictionary: git clone https://github.com/petermr/dictionary
 - Description: A brief description of the plant part that has been identified in that row.
 
 # Steps for creation of dictionary:
-- Collected wikidata IDs from the previous dictionary created by Emanuel Faria containing 285 entries. 
+- Collected wikidata IDs from the existing dictionary created by Emanuel Faria containing 285 entries. 
 - Previous dictionary link : https://github.com/petermr/CEVOpen/blob/master/dictionary/eoPlantPart/eoPlantPart.xml
-- I created a SPARQL query using the wikidata IDs that I collected from previous dictionary.
+- SPARQL query can be created by clicking on the "Query Service" in the link : https://www.wikidata.org/wiki/Wikidata:Main_Page and click on 'Query . This will take you to the Wikidata Query Service page, where you may construct a SPARQL query for the activity dictionary.
+- The wikidata ID was utilised as a value in the SPARQL query that was used to create the dictionary activity. This query includes the languages English, Hindi, Tamil, Spanish, French, German, Chinese, and Urdu, as well as the item, label, itemLabel, and itemAltLabel.
 -
