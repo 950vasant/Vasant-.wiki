@@ -15,7 +15,7 @@ The Biosynthseis of aromatic substances occurs in the leaves, which are where th
 
 # Tools
 
-## gtepapers
+## getpapers
 - getpapers is a tool written by Rik Smith-Unna, used for downloading research papers by using single line command. It can be used for searching metadata, fulltexts (in a PDF or XML form), and supplementary materials through majorly from EuropePMC along with ArXiv and Crossref. Getpapers is a convenient tool for obtaining huge numbers of papers quickly for reading or bibliometric research. 
 -The following link gives a step-by-step tutorial for installing getpapers on your local system: 
  https://github.com/petermr/tigr2ess/blob/master/installation/windows/INSTALLATION.md
@@ -45,7 +45,7 @@ C:\Users\vasan>getpapers
     -r, --restart             restart file downloads after failure
 ```
 
-## Pygetpapers
+## pygetpapers
 - Pygetpapers is a python version of getpapers. It makes requests to open access scientific text repositories, analyses the hits, and downloads the articles without further interaction. Ayush Garg has created this tool that makes possible to search for scientific articles. The tool is available on GitHub.
 - The following link gives a step-by-step tutorial for installing getpapers on your local system:
 https://github.com/petermr/pygetpapers/blob/main/README.md#6-installation
@@ -111,7 +111,7 @@ optional arguments:
 
 ![New Microsoft PowerPoint Presentation](https://user-images.githubusercontent.com/78352043/123509460-4f114300-d693-11eb-9542-67d4d965c900.jpg)
 
-## Git clone
+## git clone
 - To run software, you must clone the following repositories into your local machine using the command line prompt (cmd)
 dictionary: git clone https://github.com/petermr/dictionary
 - CEVOpen: git clone https://github.com/petermr/CEVOpen
