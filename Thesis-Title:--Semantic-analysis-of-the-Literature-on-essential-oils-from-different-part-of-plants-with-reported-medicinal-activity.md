@@ -103,7 +103,8 @@ optional arguments:
 ## pyami/ami_gui.py
 - pyami is a search engine for reading and analysing documents that is analogous to the ami interface. pyami visually shows the search frequency values. Various queries can be made by clicking on different options of dictionaries, minicorpus and sections.  pyami can be used for analysing as well as downloading papers using pygetpapers.
 
-![image](https://user-images.githubusercontent.com/78352043/123972391-6ecca200-d9d8-11eb-9e94-45bea305b027.png)
+
+![ami gui diagram](https://user-images.githubusercontent.com/78352043/123974371-2f9f5080-d9da-11eb-8bdf-e0b909d150c0.jpg)
 
 ## Wikidata
 - Wikidata is an open and free repository of information that can be edited by both humans and machines. Wikidata includes a number of characteristics that are essential for a scientific knowledgebase, including the way to obtain references and qualifiers for individual claims, a simple live updating method, and the ability to audit every modification via public registers. Wikidata collaborates with a number of other organisations in a range of fields. Wikidata's design is built on widely used web standards for expressing its content, such as XML, JSON, and RDF.
