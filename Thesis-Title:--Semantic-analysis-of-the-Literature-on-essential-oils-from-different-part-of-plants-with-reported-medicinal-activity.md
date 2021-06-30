@@ -212,3 +212,6 @@ SELECT * WHERE {
   OPTIONAL { ?urwikipedia schema:about ?item; schema:isPartOf <https://ur.wikipedia.org/> }
 }
 ```
+- After obtaining the result, a SPARQL endpoint was retrieved and the SPARQL file was downloaded.
+- The SPARQL results were transformed into dictionary form using `amidict`.
+- 
