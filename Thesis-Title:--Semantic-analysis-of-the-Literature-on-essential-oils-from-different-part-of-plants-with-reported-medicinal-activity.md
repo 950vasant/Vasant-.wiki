@@ -97,10 +97,18 @@ optional arguments:
   -c, --makecsv         Stores the per-document metadata as csv. Works only with --api method.
   --synonym             Results contain synonyms as well.
 ```
-pygetpapers -q <"project title"> -o <output directory> -x<xml> -p<pdf> -k <number of papers required> -c <csv metadata file>
+`pygetpapers -q <"project title"> -o <output directory> -x<xml> -p<pdf> -k <number of papers required> -c <csv metadata file>`
 ## ami
-- ami is a simple tool written in Java used for managing research papers according to our use. It can be used to download, annotate, analyze texts, tables and diagrams along with creating dictionaries. Papers can be divided into body,front,back and groups using `ami section`. Sectioning downloaded files provides a tree structure for us, allowing us to navigate the file's information more easily. `ami search` analyses and searches the keywords in the project repository, producing the term's frequency data table and the corpus's histogram. In order to convert the SPARQL end point results into the dictionary format, the `amidict` is used.
+- ami is a simple tool written in Java used for managing research papers according to our use. It can be used to download, annotate, analyze texts, tables and diagrams along with creating dictionaries. 
+- Papers can be divided into body,front,back and groups using `ami section`. Sectioning downloaded files provides a tree structure for us, allowing us to navigate the file's information more easily.`ami -p <cproject> section`
 
+
+- `ami search` analyses and searches the keywords in the project repository, producing the term's frequency data table and the corpus's histogram. `ami –p <cproject><directory> search –dictionary <path>`
+
+-In order to convert the SPARQL end point results into the dictionary format, the `amidict` is used.
+```
+amidict -vv –dictionary <name of dictionary> --directory <Path of the directory folder> --input <SPARQL endpoint output name> create --informat wikisparqlxml --sparqlmap wikidataURL = item, name = itemLabel, term = itemLabel --transformName wikidataID=EXTRACT(wikidataURL,./(.))
+```
 ## pyami/ami_gui.py
 - pyami is a search engine for reading and analysing documents that is analogous to the ami interface. pyami visually shows the search frequency values. Various queries can be made by clicking on different options of dictionaries, minicorpus and sections.  pyami can be used for analysing as well as downloading papers using pygetpapers.
 
