@@ -228,7 +228,9 @@ https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlantPart
 ## Creation of minicorpus
 
 - The programme "getpapers" was used to create a mini-corpus of open scientific literature on "plant parts and essential oil" from EuroPMC
-getpapers -q "(plant parts) AND (essential oil)" -o plantpart -x -p -k 100 
+`getpapers -q "(plant parts) AND (essential oil)" -o plantpart -x -p -k 100 `.
+Note : Pygetpapers can also be used to construct a corpus
+
 
 The query is denoted by -q.
 - `-o` refers to the output directory, which in my case is an `plantpart`.
@@ -238,3 +240,5 @@ The query is denoted by -q.
 
 
 ![minicorpus images](https://user-images.githubusercontent.com/78352043/124072379-52734880-da5e-11eb-9380-606ea40818c0.jpg)
+
+
