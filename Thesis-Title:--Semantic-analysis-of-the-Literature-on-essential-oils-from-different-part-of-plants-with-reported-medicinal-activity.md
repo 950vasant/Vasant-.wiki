@@ -222,3 +222,5 @@ amidict -vv --dictionary plant_part --directory plant_part --input sparql create
 
 - In the output directory, the dictionary was saved in xml format. The activity dictionary output from the CEVOpen GitHub repository is as follows:
 https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlantPart
+
+![SS dictionary](https://user-images.githubusercontent.com/78352043/124063012-87c46a00-da4f-11eb-8119-dde62188da1e.jpg)
