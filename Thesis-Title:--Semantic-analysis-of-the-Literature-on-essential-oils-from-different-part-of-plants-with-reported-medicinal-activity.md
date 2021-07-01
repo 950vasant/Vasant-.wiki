@@ -224,3 +224,7 @@ amidict -vv --dictionary plant_part --directory plant_part --input sparql create
 https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlantPart
 
 ![SS dictionary](https://user-images.githubusercontent.com/78352043/124063012-87c46a00-da4f-11eb-8119-dde62188da1e.jpg)
+
+## Creation of minicorpus
+
+The programme "getpapers" was used to create a mini-corpus of open scientific literature on "medicinal activity and essential oil" from EuroPMC, which provides free access to millions of publications in the field of biomedical science.
