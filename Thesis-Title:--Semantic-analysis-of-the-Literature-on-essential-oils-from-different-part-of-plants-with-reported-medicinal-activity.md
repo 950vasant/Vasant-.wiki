@@ -20,6 +20,7 @@ The Biosynthseis of aromatic substances occurs in the leaves, which are where th
 -The following link gives a step-by-step tutorial for installing getpapers on your local system: 
  https://github.com/petermr/tigr2ess/blob/master/installation/windows/INSTALLATION.md
 - Open a command line and enter getpapers, to validate the installation. 
+
 ``` 
 C:\Users\vasan>getpapers
 
@@ -44,7 +45,7 @@ C:\Users\vasan>getpapers
     --filter <filter object>  filter by key value pair, passed straight to the crossref api only
     -r, --restart             restart file downloads after failure
 ```
-
+ `getpapers -q <" Required title"> -o <output directory> -x<xml> -p<pdf> -k <amount/quantity of papers required>`
 ## pygetpapers
 - Pygetpapers is a python version of getpapers. It makes requests to open access scientific text repositories, analyses the hits, and downloads the articles without further interaction. Ayush Garg has created this tool that makes possible to search for scientific articles. The tool is available on GitHub.
 - The following link gives a step-by-step tutorial for installing getpapers on your local system:
@@ -96,7 +97,7 @@ optional arguments:
   -c, --makecsv         Stores the per-document metadata as csv. Works only with --api method.
   --synonym             Results contain synonyms as well.
 ```
-
+pygetpapers -q <"project title"> -o <output directory> -x<xml> -p<pdf> -k <number of papers required> -c <csv metadata file>
 ## ami
 - ami is a simple tool written in Java used for managing research papers according to our use. It can be used to download, annotate, analyze texts, tables and diagrams along with creating dictionaries. Papers can be divided into body,front,back and groups using `ami section`. Sectioning downloaded files provides a tree structure for us, allowing us to navigate the file's information more easily. `ami search` analyses and searches the keywords in the project repository, producing the term's frequency data table and the corpus's histogram. In order to convert the SPARQL end point results into the dictionary format, the `amidict` is used.
 
