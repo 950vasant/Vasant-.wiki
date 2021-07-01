@@ -227,10 +227,11 @@ https://github.com/petermr/CEVOpen/tree/master/dictionary/eoPlantPart
 
 ## Creation of minicorpus
 
-- The programme "getpapers" was used to create a mini-corpus of open scientific literature on "medicinal activity and essential oil" from EuroPMC
-getpapers -q "(medicinal activity) AND (essential oil)" -o plantpart -x -p -k 100 
+- The programme "getpapers" was used to create a mini-corpus of open scientific literature on "plant parts and essential oil" from EuroPMC
+getpapers -q "(plant parts) AND (essential oil)" -o plantpart -x -p -k 100 
 
 The query is denoted by -q.
 - `-o` refers to the output directory, which in my case is an `plantpart`.
 - `-x -p `denotes the addition of xml and pdf files in the search.
 - `-k 100` restricts our search to to 100 files.
+- A corpus of 100 papers was created once the command was successfully completed.
